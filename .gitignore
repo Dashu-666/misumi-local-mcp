@@ -1,0 +1,25 @@
+# Local CAD assets, installers and archives
+/单件验证_AP214/
+*.[sS][tT][pP]
+*.[sS][tT][eE][pP]
+*.FCStd*
+*.sldprt
+*.sldasm
+*.exe
+*.msi
+*.zip
+*.7z
+
+# User-specific data and runtime output
+logs/
+*.log
+*.jsonl
+.env
+.env.*
+.codex/
+config.toml
+*.pem
+*.key
+.venv/
+__pycache__/
+*.py[cod]
