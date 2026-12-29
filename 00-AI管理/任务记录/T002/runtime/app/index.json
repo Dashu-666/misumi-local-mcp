@@ -1,0 +1,12 @@
+{
+  "models": [
+    {
+      "model_number": "MCSLC32-9.53-9.53",
+      "file": "MCSLC32-9.53-9.53.stp",
+      "sha256": "9789149271177F7026A10C0AB24238B59D491EBE33948FC75844AE1C3450F4C7",
+      "rule": "mcslc-r01",
+      "dimensions_mm": {"D": 32, "d1": 9.53, "d2": 9.53, "L": 41},
+      "source": "T001/E05 · 3DCAD GO 1.3.3 用户确认的标准孔双膜片联轴器规格"
+    }
+  ]
+}
